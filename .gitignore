@@ -1,0 +1,44 @@
+# Database configurations with sensitive data
+config/config.php
+
+# PHP Session files
+session/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+.temp/
+
+# Node modules (if using)
+node_modules/
+
+# Environment files
+.env
+.env.local
+
+# Uploads (if applicable)
+uploads/
+temp/
+
+# Exports (can be regenerated)
+exports/bills/
+
+# Database backups
+*.sql.bak
+backups/
+
+# Laravel/Composer (if applicable)
+vendor/
+composer.lock
